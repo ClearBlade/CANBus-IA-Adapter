@@ -1,4 +1,4 @@
-# CAN Adapter V2 - Service Account Authentication
+# CAN Adapter with Intelligent Assets integration
 
 This is an updated version of the CAN adapter that uses ClearBlade service account authentication instead of device authentication.
 
